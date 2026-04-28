@@ -1,0 +1,8 @@
+Hello World
+This is a test file.
+Line three here.
+  indented line
+Short line.
+Another regular line of text for testing purposes.
+  This line starts with a space, so it is indented.
+Conclusion of the test file.
